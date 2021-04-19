@@ -1,0 +1,15 @@
+# random
+## number
+## float
+## viewer
+# gamble
+## slots
+# sender
+## name
+# taggeduser
+## name
+# channel
+## name
+## prefix
+# params
+## first
